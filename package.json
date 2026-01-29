@@ -8,13 +8,15 @@
     "dev:client": "vite",
     "dev:api": "node server.dev.js",
     "build": "vite build",
+    "start": "node server.js",
     "preview": "vite preview"
   },
   "dependencies": {
     "@upstash/ratelimit": "^2.0.8",
     "@upstash/redis": "^1.36.1",
     "react": "^19.0.0",
-    "react-dom": "^19.0.0"
+    "react-dom": "^19.0.0",
+    "sirv": "^3.0.2"
   },
   "devDependencies": {
     "@types/react": "^19.0.0",
